@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">homework1</string>
+    <string name="title_shop">Shop</string>
+    <string name="category_clothing">Clothing</string>
+    <string name="title_payment">Payment</string>
+    <string name="contact_info">Contact Information</string>
+    <string name="contact_phone">+995555335340</string>
+    <string name="contact_email">saba.baramidze.2@btu.edu.ge</string>
+    <string name="title_item">Item</string>
+    <string name="discount_badge">5% Discount &#x2715;</string>
+    <string name="title_shipping">Shipping Options</string>
+    <string name="shipping_standard">Standard</string>
+    <string name="shipping_free">FREE</string>
+    <string name="shipping_express">Express</string>
+    <string name="shipping_express_price">$1,700</string>
+    <string name="shipping_date">Delivered on or before Thursday, 23 April 2026</string>
+    <string name="title_total">Total</string>
+    <string name="btn_pay">Pay</string>
+    <string name="title_done">Done!</string>
+    <string name="desc_done">Your card has been successfully charged</string>
+    <string name="btn_go_home">Go To First Page</string>
+</resources>
